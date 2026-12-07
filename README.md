@@ -4,7 +4,7 @@
 
 A tiny macOS menu-bar app that blocks distracting apps and websites during your work blocks, inspired by [Opal](https://www.opal.so). It works with any Chromium browser (Chrome, Helium, Brave, Edge, Arc, Vivaldi…).
 
-One Swift file, no dependencies, about 350 KB.
+One Swift file, no dependencies, about 550 KB.
 
 ## Features
 
